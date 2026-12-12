@@ -48,3 +48,33 @@ a:visited {
 .navigation_items li {
     margin-top: 2vmin;
 }
+
+.store_links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 24px;
+    padding: 16px;
+}
+
+.store_links a {
+    display: block;
+    line-height: 0;
+    border-radius: 7px;
+}
+
+.store_badge {
+    display: block;
+    width: auto;
+    height: 53px;
+    border-radius: 7px;
+    transition: filter 0.2s ease, transform 0.2s ease;
+}
+
+.store_links a:hover .store_badge,
+.store_links a:focus-visible .store_badge {
+    filter: brightness(1.12);
+    transform: translateY(-1px);
+}
